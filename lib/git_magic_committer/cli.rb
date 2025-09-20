@@ -6,7 +6,7 @@ require "open3"
 
 module GitMagicCommitter
   class CLI < Thor
-    desc "commit", "Adiciona mudanças, cria commit e (opcional) dá push"
+    desc "commit", "Adiciona mudanças, cria commit e (opcional) dá push."
     method_option :message, aliases: "-m", type: :string, required: true
     method_option :all,     aliases: "-a", type: :boolean, default: true
     method_option :push,                  type: :boolean, default: true
